@@ -1,0 +1,32 @@
+/* Change these to restyle the whole site */
+:root {
+  --dark: #10313f;
+  --accent: #f2b632;
+  --text: #1d2a30;
+  --page: #ffffff;
+  --line: #cfd9dd;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 18px/1.6 "Segoe UI", system-ui, sans-serif; color: var(--text); background: var(--page); }
+h1, h2, h3 { line-height: 1.2; margin: 0 0 16px; }
+h1 { font-size: clamp(34px, 6vw, 60px); max-width: 18ch; }
+h2 { font-size: 32px; }
+p { margin: 0 0 12px; max-width: 65ch; }
+
+.bar { display: flex; flex-wrap: wrap; gap: 8px 32px; justify-content: space-between; align-items: center; padding: 16px 6vw; background: var(--dark); }
+.bar a { color: #fff; text-decoration: none; }
+.bar nav { display: flex; gap: 24px; }
+.bar nav a:hover { text-decoration: underline; }
+.name { font-weight: 700; font-size: 20px; }
+
+section { padding: 72px 6vw; border-bottom: 1px solid var(--line); scroll-margin-top: 16px; }
+.intro { background: var(--dark); color: #fff; padding-block: 96px; }
+.button { display: inline-block; margin-top: 16px; padding: 12px 24px; background: var(--accent); color: #1d2a30; font-weight: 600; text-decoration: none; border-radius: 4px; }
+.button:hover { filter: brightness(1.08); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; }
+.list article { border-top: 3px solid var(--dark); padding-top: 16px; }
+footer { padding: 32px 6vw; }
